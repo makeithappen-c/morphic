@@ -14,6 +14,8 @@ An AI-powered search engine with a generative UI.
 - ✅ [Verified models](#-verified-models)
 - 👥 [Contributing](#-contributing)
 
+📝 Explore AI-generated documentation on [DeepWiki](https://deepwiki.com/makeithappen-c/morphic)
+
 ## 🛠 Features
 
 ### Core Features
